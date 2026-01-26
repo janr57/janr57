@@ -1,7 +1,6 @@
-- 👋 Hi, I’m @janr57 and 65 years old.
-- 👀 I’m interested in c, rust, lisp and openbsd and physics.
+- 👋 Hi, I’m @janr57 and 68 years old.
+- 👀 I’m interested in c, rust, lisp, linux, openbsd, mathematics and physics.
 - 🌱 I’m currently learning all of it, but physics and engineering studies are very absorbing and I don't have much time. 
-- 💞️ I’m looking forward to collaborate on openbsd development :) :) :)
 
 <!---
 janr57/janr57 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
